@@ -64,7 +64,7 @@ A collection of hands-on projects, technical documentation, and real-world inspi
 - [Cisco_Networking_Labs](https://github.com/amirhossein-nazemi/cisco-networking-labs)
 
 ### 🔧 IT Infrastructure
-- Mikrotik RouterOS Labs *(coming Soon)*
+- [Mikrotik_RouterOS_Labs](https://github.com/amirhossein-nazemi/mikrotik-routeros-labs)
 - VoIP & Issabel Labs *(Coming Soon)*
 - Linux, Windows & Virtualization *(Coming Soon)*
 
